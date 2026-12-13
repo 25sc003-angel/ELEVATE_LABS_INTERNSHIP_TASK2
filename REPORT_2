@@ -1,0 +1,37 @@
+Template 2 – Confidential Board Review Document
+
+-> FINDINGS :
+Field &	Findings :
+1. What arrived -	File-sharing notification containing a document link.
+2. Sender name and address -	Displays a supervisor's name through {{.Target-Supervisor}}; actual sender address is not visible.
+3. What made it suspicious - Confidential document, urgent feedback request, leadership impersonation, and unresolved template placeholders.
+4. Clicked, replied, or entered anything - Unknown and no evidence of document access or credential submission.
+5. Who else got it - Appears personalized to an individual employee using target-name placeholders.
+6. Time received and reported	Displays - {{DateNow}}; actual receipt and reporting times cannot be established.
+
+-> PHISHING EMAIL INVESTIGATION REPORT 2 :
+Subject: Confidential Board Review Draft – File Sharing Notification
+
+1. Basic Details
+- How it arrived: File-sharing notification or document-sharing email.
+- When it happened: The notification contains an unresolved date placeholder, `{{DateNow}}`. Actual receipt and reporting times are unknown.
+- Who sent it: The displayed sender is represented by `{{.Target-Supervisor}}`. The actual sender email address is not visible.
+
+2. What the Message Says
+- Subject: Confidential Board Review Draft – File Sharing Notification.
+- The trick: The recipient is told that their supervisor has shared a confidential leadership document and requests quick feedback before the end of the day.
+- File name: Board_Review_Draft_Confidential.docx.
+- Call to action: Open Document.
+- Suspicious element: It exploits workplace hierarchy, confidentiality, and urgency. The unresolved placeholders suggest that the message was generated from a reusable template.
+
+3. Did Anyone Fall for It?
+- Clicks: Unknown whether the recipient selected Open Document.
+- Shared information: No evidence of credentials or personal information being entered.
+- Recipients: The message appears personalized using employee and supervisor placeholders. Actual distribution is unknown.
+
+4. Actions Taken
+- Threat level: High suspicion – potential targeted phishing attempt.
+- Recommended actions: Verify the document-sharing request directly with the supervisor. Do not open the attachment or enter credentials through an unverified page. Report the message to IT security and inspect the document-sharing destination.
+
+5. Conclusion
+This template uses the authority of a supervisor and the sensitivity of confidential board-level information to encourage the recipient to open a document urgently. The unresolved placeholders and lack of verifiable sender information are additional warning signs.
