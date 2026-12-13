@@ -1,0 +1,36 @@
+Template 3 – Quarterly Planning Review
+
+-> FINDINGS :
+Field	& Findings :
+1. What arrived - Google Calendar meeting invitation.
+2. Sender name and address -	Finance Planning – Organizer; alex.morgan@example.com.
+3. What made it suspicious	- Unexpected meeting rescheduling and instructions to open a planning document.
+4. Clicked, replied, or entered anything	 - Unknown and no evidence of recipient interaction.
+5. Who else got it	- Appears to be addressed to an individual attendee.
+6. Time received and reported - Thursday, 6 November, 9:10 AM–9:40 AM (meeting time). Actual receipt and reporting times are unknown.
+
+-> PHISHING EMAIL INVESTIGATION REPORT 3 :
+Subject: Quarterly Planning Review
+
+1. Basic Details
+- How it arrived: Google Calendar invitation.
+- When it happened: The invitation displays Thursday, 6 November, with a meeting scheduled from 9:10 AM to 9:40 AM. The year and actual receipt time are not confirmed.
+- Who sent it: Finance Planning, with the displayed organizer address alex.morgan@example.com.
+
+2. What the Message Says
+- Subject: Quarterly Planning Review.
+- The trick: The recipient is informed that the meeting has been moved to today and is instructed to have a planning document ready.
+- Meeting link: meet.google.com/qpr-vxkd-tzw.
+- Suspicious element: The unexpected schedule change encourages the recipient to act quickly and join the meeting without independently verifying the change.
+
+3. Did Anyone Fall for It?
+- Clicks: Unknown whether the recipient joined the meeting.
+- Shared information: No evidence of credentials or personal information being submitted.
+- Recipients: Appears to be an individual invitation; distribution is unconfirmed.
+
+4. Actions Taken
+- Threat level: Suspicious – requires verification.
+- Recommended actions: Verify the meeting with the organizer through a trusted communication channel. Report the invitation if unauthorized and avoid opening unexpected documents or links.
+
+5. Conclusion
+The invitation uses a routine business meeting and an unexpected schedule change to encourage immediate action. The message should be verified before the recipient follows its instructions.
