@@ -1,0 +1,36 @@
+Template 1 – Mandatory Workplace Health & Safety Policy Briefing
+
+-> FINDINGS : 
+Field &	Findings :
+1. What arrived - Forwarded email containing a workplace policy briefing announcement.
+2. Sender name and address - Workplace Health & Safety; wh-notices@securesupportcloud.com. Forwarded by Sarah Williams.
+3. What made it suspicious - Unexpected mail, External sender domain, mandatory attendance claims, attendance tracking, and pressure to download a document.
+4. Clicked, replied, or entered anything - Unknown and no evidence of recipient interaction.
+5. Who else got it -Addressed to All Staff, suggesting a broad employee target group.
+6. Time received and reported	- Forwarded message dated November 6, 2026. Actual receipt and reporting times are unknown.
+
+PHISHING EMAIL INVESTIGATION REPORT - 01
+Subject: Mandatory Workplace Health & Safety Policy Briefing
+
+1. Basic Details
+- How it arrived: Forwarded email.
+- When it happened: November 6, 2026, according to the forwarded message.
+- Who sent it: Workplace Health & Safety, using wh-notices@securesupportcloud.com. The message was forwarded by Sarah Williams.
+
+2. What the Message Says
+- Subject: Mandatory: Workplace Health & Safety Policy Briefing.
+- The trick: The email claims that all employees must attend a briefing on an updated workplace safety policy (version 3.2). It states that attendance will be recorded and employees must download a copy of the policy.
+- Meeting link: meet.google.com/wkh-rqbn-yds.
+- Suspicious element: It uses organizational authority, mandatory attendance, and compliance pressure to encourage employees to join an unfamiliar meeting and download a file.
+
+3. Did Anyone Fall for It?
+- Clicks: Unknown whether employees joined the meeting.
+- Shared information: No evidence of passwords, OTPs, or other information being submitted.
+- Recipients: The forwarded message explicitly addresses All Staff, indicating a potentially broad target group.
+
+4. Actions Taken
+- Threat level: High suspicion – potential organizational phishing attempt.
+- Recommended actions: Verify the sender with the official Workplace Health & Safety department. Report the email to IT security, inspect the meeting link, and quarantine the message if confirmed malicious.
+
+5. Conclusion
+This email uses workplace safety requirements and mandatory attendance to establish false trust and urgency. Its external sender domain and request to download a document make independent verification necessary.
